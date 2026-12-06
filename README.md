@@ -40,6 +40,7 @@ execução.
 | [1.4 · Parte 1](aulas/1.4-parte-1/) | Gates, aprovação e o que o agente nunca decide sozinho | — | 1 |
 | [2.1 · Parte 1](aulas/2.1-parte-1/) | Instalar, configurar o harness e conferir com o doctor | — | 1 |
 | [2.2 · Parte 1](aulas/2.2-parte-1/) | Spaces, intents e o registro de cada trabalho | — | 1 |
+| [3.1 · Parte 1](aulas/3.1-parte-1/) | Capturar a intenção e definir o escopo | — | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
