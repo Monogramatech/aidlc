@@ -42,6 +42,7 @@ execução.
 | [2.2 · Parte 1](aulas/2.2-parte-1/) | Spaces, intents e o registro de cada trabalho | — | 1 |
 | [3.1 · Parte 1](aulas/3.1-parte-1/) | Capturar a intenção e definir o escopo | — | 1 |
 | [3.1 · Parte 2](aulas/3.1-parte-2/) | Viabilidade, rascunhos de tela e a passagem para a Inception | — | 1 |
+| [4.1 · Parte 1](aulas/4.1-parte-1/) | Requisitos que um agente consegue seguir | — | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
