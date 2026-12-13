@@ -46,6 +46,7 @@ execução.
 | [4.1 · Parte 2](aulas/4.1-parte-2/) | Histórias de usuário, personas e critérios de aceite | — | 1 |
 | [4.2 · Parte 1](aulas/4.2-parte-1/) | Design de domínio: componentes e decisões registradas | — | 1 |
 | [4.2 · Parte 2](aulas/4.2-parte-2/) | Units of Work e contratos: o que dá para construir separado | — | 1 |
+| [4.3 · Parte 1](aulas/4.3-parte-1/) | Bolts, o comando de verificação e o segundo gate | — | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
