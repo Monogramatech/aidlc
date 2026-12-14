@@ -48,6 +48,7 @@ execução.
 | [4.2 · Parte 2](aulas/4.2-parte-2/) | Units of Work e contratos: o que dá para construir separado | — | 1 |
 | [4.3 · Parte 1](aulas/4.3-parte-1/) | Bolts, o comando de verificação e o segundo gate | — | 1 |
 | [4.4 · Parte 1](aulas/4.4-parte-1/) | Engenharia reversa e as práticas do time | — | 1 |
+| [5.1 · Parte 1](aulas/5.1-parte-1/) | Design funcional, requisitos não funcionais e infraestrutura | — | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
