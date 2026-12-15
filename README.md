@@ -49,6 +49,7 @@ execução.
 | [4.3 · Parte 1](aulas/4.3-parte-1/) | Bolts, o comando de verificação e o segundo gate | — | 1 |
 | [4.4 · Parte 1](aulas/4.4-parte-1/) | Engenharia reversa e as práticas do time | — | 1 |
 | [5.1 · Parte 1](aulas/5.1-parte-1/) | Design funcional, requisitos não funcionais e infraestrutura | — | 1 |
+| [5.2 · Parte 1](aulas/5.2-parte-1/) | O plano de código, a geração e o esqueleto que anda | — | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
