@@ -53,6 +53,7 @@ execução.
 | [5.2 · Parte 2](aulas/5.2-parte-2/) | O checkpoint da Unit: verificar, aprovar ou pedir mudança | — | 1 |
 | [5.3 · Parte 1](aulas/5.3-parte-1/) | Build and Test, o pipeline de CI e o terceiro gate | — | 1 |
 | [6.1 · Parte 1](aulas/6.1-parte-1/) | Pipeline de deploy, ambientes e a execução do deploy | — | 1 |
+| [6.2 · Parte 1](aulas/6.2-parte-1/) | Observabilidade, incidentes, desempenho e o laço de volta | — | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
