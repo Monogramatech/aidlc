@@ -55,6 +55,7 @@ execução.
 | [6.1 · Parte 1](aulas/6.1-parte-1/) | Pipeline de deploy, ambientes e a execução do deploy | — | 1 |
 | [6.2 · Parte 1](aulas/6.2-parte-1/) | Observabilidade, incidentes, desempenho e o laço de volta | — | 1 |
 | [7.1 · Parte 1](aulas/7.1-parte-1/) | Uma correção vira regra: memória, regras e sensores | — | 1 |
+| [7.2 · Parte 1](aulas/7.2-parte-1/) | Os padrões da empresa dentro do AI-DLC | — | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
