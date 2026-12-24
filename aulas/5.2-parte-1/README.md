@@ -1,6 +1,6 @@
 # Aula 5.2, Parte 1: O plano de código, a geração e o esqueleto que anda
 
-**No vídeo:** Código gerado por IA com aprovação: o plano, os testes e o esqueleto
+**No vídeo:** Código gerado por IA com aprovação: plano, testes e esqueleto
 
 Vídeo da playlist "Curso de AI-DLC: desenvolvimento com agentes de IA, da ideia ao deploy", no canal MonogramaTech no YouTube.
 

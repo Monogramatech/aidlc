@@ -1,6 +1,6 @@
 # Aula 4.2, Parte 2: Units of Work e contratos: o que dá para construir separado
 
-**No vídeo:** Units of Work e contratos com IA: o que dá para construir separado
+**No vídeo:** Units of Work e contratos com IA: o que construir separado
 
 Vídeo da playlist "Curso de AI-DLC: desenvolvimento com agentes de IA, da ideia ao deploy", no canal MonogramaTech no YouTube.
 

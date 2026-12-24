@@ -1,6 +1,6 @@
 # Aula 4.1, Parte 1: Requisitos que um agente consegue seguir
 
-**No vídeo:** Requisitos que um agente consegue seguir: perguntas, números e o revisor
+**No vídeo:** Requisitos que um agente segue: perguntas, números e o revisor
 
 Vídeo da playlist "Curso de AI-DLC: desenvolvimento com agentes de IA, da ideia ao deploy", no canal MonogramaTech no YouTube.
 
