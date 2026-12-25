@@ -58,6 +58,7 @@ execução.
 | [7.2 · Parte 1](aulas/7.2-parte-1/) | Os padrões da empresa dentro do AI-DLC | — | 1 |
 | [7.3 · Parte 1](aulas/7.3-parte-1/) | Retomar, refazer e pular: o registro que permite voltar | — | 1 |
 | [8.1 · Parte 1](aulas/8.1-parte-1/) | Da ideia à especificação | — | 1 |
+| [8.1 · Parte 2](aulas/8.1-parte-2/) | Do plano ao código verificado | — | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
