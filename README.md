@@ -61,6 +61,7 @@ execução.
 | [8.1 · Parte 2](aulas/8.1-parte-2/) | Do plano ao código verificado | — | 1 |
 | [8.1 · Parte 3](aulas/8.1-parte-3/) | A retrospectiva do ciclo | sim | 1 |
 | [8.2 · Parte 1](aulas/8.2-parte-1/) | Corrigir o requisito primeiro, depois o código | sim | 1 |
+| [9.1 · Parte 1](aulas/9.1-parte-1/) | O que levar para um projeto real | sim | 1 |
 
 Cada pasta tem um README com o que a parte mostra, o bloco "Reproduza", os exercícios com uma boa resposta e as fontes.
 
